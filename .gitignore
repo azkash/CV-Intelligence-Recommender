@@ -1,0 +1,9 @@
+# Mengabaikan virtual environment
+venv/
+
+# Mengabaikan file cache Python
+__pycache__/
+*.pyc
+
+# Mengabaikan file PDF mentah agar privasi CV terjaga
+data/raw/*.pdf

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "JOB001",
+    "title": "AI/ML Engineer",
+    "description": "We are looking for an AI Engineer with strong skills in Python, deep learning, and NLP. Experience with PyTorch or TensorFlow is required. Familiarity with transformer models and building data pipelines is a big plus."
+  },
+  {
+    "id": "JOB002",
+    "title": "Fullstack Web Developer",
+    "description": "Seeking a developer skilled in PHP, Laravel, and JavaScript (React). Must be comfortable with SQL databases like PostgreSQL and building RESTful APIs. Frontend experience is required."
+  },
+  {
+    "id": "JOB003",
+    "title": "Digital Marketing Specialist",
+    "description": "Looking for a creative marketer to handle social media campaigns, SEO, and content writing. Must have excellent communication skills and experience with Google Analytics."
+  }
+]
